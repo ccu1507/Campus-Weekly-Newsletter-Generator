@@ -6,9 +6,7 @@ from datetime import datetime
 
 app = Flask(__name__, static_folder='.')
 CORS(app)
-
-
-
+#here we have
 
 @app.route('/')
 def index():
